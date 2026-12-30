@@ -1,0 +1,22 @@
+.f_family1{
+    font-family: cursive;
+    text-transform: capitalize;
+}
+.f_family2{
+    font-family: monospace;
+    line-height: 3;
+}
+.f_family3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:blueviolet;
+    
+}
+.f_family4{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.f_weight{
+    font-weight: 900;
+    font-style: italic;
+    font-size: 20px;
+}

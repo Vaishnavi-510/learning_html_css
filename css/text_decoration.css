@@ -1,0 +1,13 @@
+.t_decor_over{
+    text-decoration: overline;
+}
+.t_decor_under{
+    text-decoration: underline;
+}
+.t_decor_linethrough{
+    text-decoration: line-through;
+}
+.t_decor{
+    text-decoration:overline underline line-through;
+    
+}

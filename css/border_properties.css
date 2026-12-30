@@ -1,0 +1,62 @@
+.b_prop1{
+    width:400px;
+    border:10px solid brown;
+
+}
+.b_prop2{
+    width:400px;
+    border:10px dotted brown;}
+.b_prop3{
+    width:400px;
+    border:10px dashed brown;
+
+}
+.b_prop4{
+    width:400px;
+    border:10px double brown;
+
+}
+.b_prop5{
+    width:400px;
+    border:10px inset brown;
+
+}
+.b_prop6{
+    width:400px;
+    border:10px outset brown;
+
+}
+.b_prop7{
+    width:400px;
+    border:10px groove brown;
+
+}
+.b_prop8{
+    width:400px;
+    border:10px ridge brown;
+
+}
+.b_prop9{
+    width:400px;
+    border-radius:200px;
+
+}
+.b_prop10{
+    width:400px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 80px;
+    border-bottom-right-radius: 160px;
+    border-bottom-left-radius: 10px;
+
+}
+.b_prop11{
+    width:400px;
+    border-radius: 40px 100px 40px 100px;
+
+}
+.b_prop12{
+    width:400px;
+    border:10px ridge;
+    border-color:red blue black brown;
+
+}

@@ -1,0 +1,10 @@
+.t_letter_space{
+    letter-spacing: 8px;
+}
+.t_word_space{
+    word-spacing: 20px;
+}
+.t_line_height{
+    line-height: 25px;
+    
+}

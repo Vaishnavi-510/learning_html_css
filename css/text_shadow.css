@@ -1,0 +1,23 @@
+.shadow1{
+    text-shadow: 3px 4px 6px green;
+    color:black;
+    font-size:60px;
+}
+.shadow2{
+    text-shadow: 2px 7px 8px red;
+    color:blue;
+    font-size:60px;
+}
+.shadow3{
+    text-shadow: 1px 3px 7px rgb(223, 29, 172);
+    color:black;font-size:60px
+}
+.b_shadow{
+    box-shadow:8px 4px 6px blue;
+    width:500px
+}
+
+.d_shadow{
+    width:200px;
+    filter: drop-shadow(3px 3px 5px blue);
+}
